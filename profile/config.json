@@ -12,13 +12,13 @@
   "degree": "B.E. Computer Engineering",
   "college": "Watumull Institute of Engineering and Technology",
   "academic_period": "2023–2027",
-  "cgpa": "",
-  "accent": "#F2A65A",
-  "background": "#101114",
-  "panel": "#191B20",
-  "muted": "#A7ABB4",
-  "text": "#F4F1EB",
-  "linkedin_url": "",
+  "cgpa": "9.33",
+  "accent": "#F3C34E",
+  "background": "#101322",
+  "panel": "#252D42",
+  "muted": "#A9B0C1",
+  "text": "#F5F3ED",
+  "linkedin_url": "https://www.linkedin.com/in/vishal-moota/",
   "projects": [
     {
       "name": "VitalSense",
@@ -63,17 +63,23 @@
     {
       "title": "CSI Technical Co-Head",
       "detail": "Organized technical events and supported delivery of the 24-hour Hackverse 2.0 hackathon.",
-      "year": "2025\u201326"
+      "year": "2025–26"
     },
     {
-      "title": "NEC \u2014 IIT Bombay Finalist",
+      "title": "NEC — IIT Bombay Finalist",
       "detail": "Selected as a finalist through the E-Cell committee.",
       "year": "2025"
     },
     {
       "title": "Hackathon Finalist",
-      "detail": "Hack To Crack 2.0 \u00b7 SYN3RGY 3.0 \u00b7 HackCelestial 3.0",
-      "year": "2025\u201326"
+      "detail": "Hack To Crack 2.0 · SYN3RGY 3.0 · HackCelestial 3.0",
+      "year": "2025–26"
     }
-  ]
+  ],
+  "competitive_programming": {
+    "leetcode": "",
+    "codechef": "",
+    "geeksforgeeks": "",
+    "hackerrank": ""
+  }
 }

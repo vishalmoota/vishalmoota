@@ -2,17 +2,21 @@
 """Generate accessible, animated SVG cards for the GitHub profile README."""
 
 import html
+import base64
+import re
+import sys
 import json
 import os
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from collections import defaultdict
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
 CFG = json.loads((ROOT / "profile" / "config.json").read_text(encoding="utf-8"))
-OUT = ROOT / "dist"
+OUT = ROOT / "profile-assets"
 OUT.mkdir(exist_ok=True)
 
 BG = CFG["background"]
@@ -21,7 +25,7 @@ ACCENT = CFG["accent"]
 TEXT = CFG["text"]
 MUTED = CFG["muted"]
 USER = CFG["username"]
-PALETTE = ("#25272D", "#503B2E", "#8B5C35", "#C47F43", ACCENT)
+PALETTE = ("#252D42", "#58683B", "#819E42", "#B4D45A", "#F3C34E")
 
 QUERY = """
 query($login:String!,$from:DateTime!,$to:DateTime!,$after:String){
@@ -36,7 +40,7 @@ query($login:String!,$from:DateTime!,$to:DateTime!,$after:String){
   }
   contributionsCollection(from:$from,to:$to){
    totalCommitContributions totalPullRequestContributions totalIssueContributions
-   contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}
+   contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}
   }
  }
 }
@@ -53,7 +57,7 @@ def svg_open(width, height, title, description):
         f"<title id=\"title\">{esc(title)}</title>",
         f"<desc id=\"desc\">{esc(description)}</desc>",
         "<defs>",
-        f'<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="{ACCENT}"/><stop offset="1" stop-color="#B875C8"/></linearGradient>',
+        f'<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="{ACCENT}"/><stop offset="1" stop-color="#F29B38"/></linearGradient>',
         f'<radialGradient id="hero-glow"><stop stop-color="{ACCENT}" stop-opacity=".2"/><stop offset="1" stop-color="{BG}" stop-opacity="0"/></radialGradient>',
         '<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>',
         "<style>",
@@ -68,7 +72,7 @@ def svg_open(width, height, title, description):
         "@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}",
         "</style>",
         "</defs>",
-        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="22" fill="{BG}" stroke="#34363D"/>',
+        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="22" fill="{BG}" stroke="#3A435A"/>',
     ]
 
 
@@ -151,7 +155,31 @@ def api_data():
     return user
 
 
+def avatar_data():
+    """Embed the actual avatar on Actions; preserve the last good image on failure."""
+    existing = OUT / "hero.svg"
+    if os.environ.get("PROFILE_REFRESH_AVATAR") == "1":
+        try:
+            request = urllib.request.Request(f"https://github.com/{USER}.png?size=256", headers={"User-Agent": "profile-render"})
+            with urllib.request.urlopen(request, timeout=20) as response:
+                data = response.read(2_000_001)
+            if len(data) > 2_000_000:
+                raise ValueError("avatar too large")
+            mime = "image/png" if data.startswith(b"\x89PNG\r\n\x1a\n") else "image/jpeg" if data.startswith(b"\xff\xd8\xff") else None
+            if not mime:
+                raise ValueError("unexpected avatar format")
+            return f"data:{mime};base64,{base64.b64encode(data).decode('ascii')}"
+        except (OSError, ValueError) as error:
+            print(f"Warning: could not refresh avatar: {error}", file=sys.stderr)
+    if existing.exists():
+        match = re.search(r'data:image/(?:png|jpeg);base64,[A-Za-z0-9+/=]+', existing.read_text(encoding="utf-8"))
+        if match:
+            return match.group(0)
+    return f"https://github.com/{USER}.png"
+
+
 def write_hero():
+    import design
     lines = svg_open(
         1200,
         315,
@@ -163,9 +191,11 @@ def write_hero():
             '<circle cx="1025" cy="155" r="172" fill="url(#hero-glow)"/>',
             f'<circle cx="1035" cy="155" r="115" fill="none" stroke="{ACCENT}" stroke-opacity=".38" stroke-dasharray="3 11"><animateTransform attributeName="transform" type="rotate" from="0 1035 155" to="360 1035 155" dur="34s" repeatCount="indefinite"/></circle>',
             '<circle cx="1035" cy="155" r="87" fill="none" stroke="url(#accent-gradient)" stroke-width="1.5" stroke-dasharray="140 405" class="pulse"><animateTransform attributeName="transform" type="rotate" from="0 1035 155" to="360 1035 155" dur="11s" repeatCount="indefinite"/></circle>',
-            f'<circle cx="1035" cy="155" r="70" fill="{PANEL}" stroke="#393B42"/>',
-            f'<text x="1035" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="{ACCENT}">VM</text>',
-            '<image href="https://github.com/vishalmoota.png" x="975" y="95" width="120" height="120" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip)"/>',
+            f'<circle cx="1035" cy="155" r="70" fill="{PANEL}" stroke="#3A435A"/>',
+            f'<image href="{avatar_data()}" x="975" y="95" width="120" height="120" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip)"/>',
+            '<path d="M975 115 H1095 M975 135 H1095 M975 155 H1095 M975 175 H1095 M975 195 H1095 M995 95 V215 M1015 95 V215 M1035 95 V215 M1055 95 V215 M1075 95 V215" clip-path="url(#avatar-clip)" stroke="#101322" stroke-opacity=".23" stroke-width="1"/>',
+            '<circle cx="1035" cy="155" r="62" fill="none" stroke="#F3C34E" stroke-width="2"/>',
+            design.logo('react', 902, 85, 26), design.logo('python', 1126, 185, 26), design.logo('javascript', 1068, 35, 26),
             f'<text x="58" y="57" class="label" fill="{ACCENT}">HELLO, WORLD — I AM</text>',
             f'<text x="55" y="119" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="{TEXT}">{esc(CFG["display_name"])}</text>',
             f'<text x="58" y="158" font-family="Arial,sans-serif" font-size="19" font-weight="600" fill="{ACCENT}">{esc(CFG["headline"])}</text>',
@@ -217,42 +247,6 @@ def write_education():
     write_svg("education.svg", lines)
 
 
-def write_tech():
-    groups = [
-        ("LANGUAGES & WEB", ["JavaScript", "Python", "HTML5", "CSS3"]),
-        ("FRONTEND", ["React", "Vite", "Tailwind CSS", "Framer Motion", "Recharts", "React Router", "Monaco Editor"]),
-        ("BACKEND & DATA", ["Node.js", "Express", "FastAPI", "REST APIs", "WebSockets", "Socket.IO"]),
-        ("DATABASES & AUTH", ["MongoDB", "Mongoose", "Firebase", "Firestore", "JWT", "bcryptjs"]),
-        ("COMPUTER VISION", ["OpenCV", "MediaPipe", "NumPy", "SciPy", "rPPG"]),
-    ]
-    lines = svg_open(
-        1200,
-        485,
-        "Project technology stack",
-        "Technologies documented in Vishal Moota's VitalSense, CodeQuest and E-Placement Portal project repositories.",
-    )
-    y = 44
-    for group, items in groups:
-        lines.append(f'<text x="34" y="{y}" class="label">{esc(group)}</text>')
-        x = 34
-        chip_y = y + 15
-        for item_index, item in enumerate(items):
-            width = max(76, len(item) * 7 + 34)
-            if x + width > 1165:
-                x = 34
-                chip_y += 40
-            lines.append(
-                f'<g class="float" style="animation-delay:{(item_index % 5) * .15}s">'
-                f'<rect x="{x}" y="{chip_y}" width="{width}" height="31" rx="15.5" fill="{PANEL}" stroke="#474047"/>'
-                f'<circle cx="{x+15}" cy="{chip_y+15.5}" r="4" fill="url(#accent-gradient)"/>'
-                f'<text x="{x+27}" y="{chip_y+20}" class="small">{esc(item)}</text></g>'
-            )
-            x += width + 10
-        y = chip_y + 62
-    lines.append(f'<text x="34" y="462" class="small">Shown because they appear in project documentation — not as proficiency ratings.</text>')
-    write_svg("tech-stack.svg", lines)
-
-
 def write_stats(user):
     collection = user["contributionsCollection"]
     repositories = user["repositories"]
@@ -260,7 +254,7 @@ def write_stats(user):
     total_stars = sum(repo["stargazerCount"] for repo in repo_nodes)
     total_contributions = collection["contributionCalendar"]["totalContributions"]
     metrics = [
-        ("PUBLIC REPOSITORIES", repositories["totalCount"], "all time"),
+        ("PUBLIC REPOSITORIES", repositories["totalCount"], "current public total"),
         ("STARS EARNED", total_stars, "across public repositories"),
         ("FOLLOWERS", user["followers"]["totalCount"], "current public profile"),
         ("COMMITS", collection["totalCommitContributions"], "last 12 months"),
@@ -273,12 +267,12 @@ def write_stats(user):
         "GitHub profile statistics",
         "Live public repository, follower, commit, pull request and issue counts from GitHub.",
     )
-    lines.append(f'<text x="30" y="39" class="label">LIVE PROFILE SNAPSHOT · {datetime.now(timezone.utc).strftime("%d %b %Y").upper()} UTC</text>')
+    lines.append(f'<text x="30" y="39" class="label">GITHUB PROFILE SNAPSHOT · {datetime.now(timezone.utc).strftime("%d %b %Y").upper()} UTC</text>')
     positions = [(30, 58), (424, 58), (818, 58), (30, 158), (424, 158), (818, 158)]
     for (label, value, note), (x, y) in zip(metrics, positions):
         lines.extend(
             [
-                f'<rect x="{x}" y="{y}" width="352" height="82" rx="15" fill="{PANEL}" stroke="#34363D"/>',
+                f'<rect x="{x}" y="{y}" width="352" height="82" rx="15" fill="{PANEL}" stroke="#3A435A"/>',
                 f'<rect x="{x}" y="{y}" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>',
                 f'<text x="{x+18}" y="{y+25}" class="label">{esc(label)}</text>',
                 f'<text x="{x+18}" y="{y+62}" class="value">{int(value):,}</text>',
@@ -320,13 +314,14 @@ def write_activity(user):
     lines.append('<text x="30" y="36" class="label">CONTRIBUTION ACTIVITY · LAST 12 MONTHS</text>')
     last_month = None
     for index, day in enumerate(days):
-        column, row = divmod(index, 7)
-        x, y = 32 + column * 16, 73 + row * 16
         date = datetime.strptime(day["date"], "%Y-%m-%d")
+        first = datetime.strptime(days[0]["date"], "%Y-%m-%d")
+        column, row = divmod(index + (first.weekday() + 1) % 7, 7)
+        x, y = 32 + column * 16, 73 + row * 16
         if date.month != last_month and row == 0:
             lines.append(f'<text x="{x}" y="62" class="small">{date.strftime("%b")}</text>')
             last_month = date.month
-        color = heat_color(day["contributionCount"], maximum)
+        color = PALETTE[{"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}.get(day.get("contributionLevel"), 0)]
         lines.append(
             f'<rect x="{x}" y="{y}" width="11" height="11" rx="2.5" fill="{color}">'
             f'<title>{esc(day["date"])}: {int(day["contributionCount"])} contributions</title></rect>'
@@ -355,10 +350,11 @@ def write_contribution_blocks(user):
     )
     lines.append('<text x="30" y="35" class="label">CONTRIBUTION BLOCK STREAM · REAL DAILY ACTIVITY</text>')
     for index, day in enumerate(days):
-        column, row = divmod(index, 7)
+        first = datetime.strptime(days[0]["date"], "%Y-%m-%d")
+        column, row = divmod(index + (first.weekday() + 1) % 7, 7)
         x, y = 32 + column * 16, 56 + row * 16
         delay = (column * 0.035 + row * 0.025) % 2.2
-        color = heat_color(day["contributionCount"], maximum)
+        color = PALETTE[{"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}.get(day.get("contributionLevel"), 0)]
         lines.append(
             f'<rect x="{x}" y="{y}" width="11" height="11" rx="2" fill="{color}">'
             f'<title>{esc(day["date"])}: {int(day["contributionCount"])} contributions</title>'
@@ -369,6 +365,85 @@ def write_contribution_blocks(user):
         )
     lines.append(f'<text x="32" y="187" class="small">{total:,} actual contributions · Animated falling-block interpretation of the same heatmap data.</text>')
     write_svg("contribution-tetris.svg", lines)
+
+
+
+def write_snake(user):
+    """Animate a decorative snake over the real calendar; cells are not fictional events."""
+    days = contribution_days(user)
+    lines = svg_open(1200, 225, "Contribution snake", "Animated snake following the GitHub contribution calendar. Cell colors are actual contribution levels.")
+    lines.append('<text x="32" y="38" class="title">Contribution snake</text>')
+    if not days:
+        lines.append('<text x="32" y="90" class="body">No contribution data available.</text>')
+        write_svg("contribution-snake.svg", lines)
+        return
+    offset = (datetime.strptime(days[0]["date"], "%Y-%m-%d").weekday() + 1) % 7
+    levels = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
+    for index, day in enumerate(days):
+        column, row = divmod(index + offset, 7)
+        x, y = 48 + column * 18, 61 + row * 18
+        color = PALETTE[levels.get(day.get("contributionLevel"), 0)]
+        lines.append(f'<rect x="{x}" y="{y}" width="13" height="13" rx="3" fill="{color}"><title>{esc(day["date"])}: {int(day["contributionCount"])} contributions</title></rect>')
+    columns = (len(days) + offset + 6) // 7
+    # Traverse columns in a continuous serpentine path, then return along the top edge.
+    points = []
+    for col in range(columns):
+        rows = range(7) if col % 2 == 0 else range(6, -1, -1)
+        points.extend((54.5 + col * 18, 67.5 + row * 18) for row in rows)
+    path = 'M' + ' L'.join(f'{x:g} {y:g}' for x, y in points) + f' L{points[-1][0]:g} 50 L{points[0][0]:g} 50 Z'
+    lines.append(f'<path d="{path}" fill="none" stroke="#f3c34e" stroke-width="5" stroke-linecap="round" stroke-dasharray="25 14000" opacity=".75"><animate attributeName="stroke-dashoffset" from="0" to="-7000" dur="40s" repeatCount="indefinite"/></path>')
+    origin_x, origin_y = points[0]
+    relative_path = 'M' + ' L'.join(f'{x-origin_x:g} {y-origin_y:g}' for x, y in points) + f' L{points[-1][0]-origin_x:g} {50-origin_y:g} L0 {50-origin_y:g} Z'
+    for segment in range(5, -1, -1):
+        radius = 6 if segment == 0 else 4.5
+        lines.append(f'<circle cx="{origin_x:g}" cy="{origin_y:g}" r="{radius}" fill="{ACCENT}" stroke="#fff3c7" stroke-width="1"><animateMotion dur="40s" begin="-{segment * .12:.2f}s" repeatCount="indefinite" path="{relative_path}"/></circle>')
+    lines.append('<text x="32" y="213" class="small">Snake motion is decorative; squares use GitHub’s actual daily contribution levels.</text>')
+    write_svg("contribution-snake.svg", lines)
+
+
+def write_contribution_dashboard(user):
+    days = contribution_days(user)
+    if not days:
+        return
+    total = user["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+    # Streaks are bounded by the queried window, not claimed as lifetime records.
+    runs, run = [], []
+    for day in days:
+        if day["contributionCount"]:
+            run.append(day["date"])
+        else:
+            if run: runs.append(run)
+            run = []
+    if run: runs.append(run)
+    longest = max(runs, key=len, default=[])
+    # A current streak remains active when only today has no contributions yet.
+    active = bool(runs and (days[-1]["contributionCount"] or (len(days) > 1 and days[-2]["contributionCount"])))
+    current = runs[-1] if active else []
+    period = f'{days[0]["date"]} – {days[-1]["date"]}'
+    cards = [("CONTRIBUTIONS", str(total), period), ("CURRENT STREAK", f"{len(current)} day{'' if len(current) == 1 else 's'}", f"{current[0]} – {current[-1]}" if current else "No active streak"), ("LONGEST STREAK", f"{len(longest)} day{'' if len(longest) == 1 else 's'}", f"{longest[0]} – {longest[-1]}" if longest else "No active days in window")]
+    lines = svg_open(1200, 210, "Contribution dashboard", "Contribution total and streaks within the queried 12-month window.")
+    lines.append('<text x="30" y="38" class="label">CONTRIBUTION PULSE / ROLLING WINDOW</text>')
+    for i, (title, value, detail) in enumerate(cards):
+        x = 30 + i * 390
+        lines.extend([f'<rect x="{x}" y="56" width="368" height="124" rx="16" fill="{PANEL}" stroke="#3A435A"/>', f'<circle cx="{x+48}" cy="118" r="25" fill="none" stroke="{ACCENT}" stroke-width="3" stroke-dasharray="115 42" class="pulse"/>', f'<text x="{x+87}" y="86" class="label">{title}</text>', f'<text x="{x+87}" y="124" class="value">{esc(value)}</text>', f'<text x="{x+87}" y="151" class="small">{esc(detail)}</text>'])
+    lines.append('<text x="30" y="199" class="small">Streaks are limited to the displayed window; today may still be in progress.</text>')
+    write_svg("contribution-dashboard.svg", lines)
+
+
+def write_activity_chart(user):
+    days = contribution_days(user)
+    if not days: return
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
+    values = [(week["contributionDays"][0]["date"], sum(d["contributionCount"] for d in week["contributionDays"])) for week in weeks if week["contributionDays"]]
+    maximum = max((v for _, v in values), default=0)
+    points = [(50 + i * 1090 / max(1, len(values)-1), 190 - 120 * v / max(1, maximum)) for i, (_, v) in enumerate(values)]
+    line = " ".join(f"{x:.1f},{y:.1f}" for x,y in points)
+    lines = svg_open(1200, 260, "Contribution activity over time", "Weekly sums of actual GitHub contribution counts in the rolling window.")
+    lines.extend(['<text x="30" y="38" class="label">CONTRIBUTION ACTIVITY / WEEKLY TOTALS</text>', '<path d="M50 70 H1140 M50 130 H1140 M50 190 H1140" stroke="#3A435A" stroke-width="1"/>', f'<polygon points="50,190 {line} 1140,190" fill="url(#accent-gradient)" opacity=".2"/>', f'<polyline points="{line}" fill="none" stroke="{ACCENT}" stroke-width="3" stroke-linejoin="round"/>', f'<text x="12" y="75" class="small">{maximum}</text>', '<text x="22" y="195" class="small">0</text>'])
+    for i in range(0, len(values), 9):
+        lines.append(f'<text x="{points[i][0]:.1f}" y="217" class="small">{esc(values[i][0][5:])}</text>')
+    lines.append('<text x="50" y="245" class="small">Weekly contributions · first and last weeks may be partial</text>')
+    write_svg("contribution-activity.svg", lines)
 
 
 def write_languages(user):
@@ -430,79 +505,27 @@ def ensure_live_asset_fallbacks():
         write_svg(filename, lines)
 
 
-def write_projects():
-    lines = svg_open(
-        1200,
-        345,
-        "Featured software projects",
-        "Three project cards with descriptions and verified links to the public repositories.",
-    )
-    for index, project in enumerate(CFG["projects"]):
-        x = 25 + index * 390
-        lines.extend(
-            [
-                f'<rect x="{x}" y="21" width="370" height="302" rx="17" fill="{PANEL}" stroke="#393B42"/>',
-                f'<rect x="{x+1}" y="22" width="368" height="2" rx="1" fill="url(#accent-gradient)"/>',
-                f'<text x="{x+20}" y="50" class="label">0{index+1} / FEATURED PROJECT</text>',
-                f'<text x="{x+20}" y="83" class="title">{esc(project["name"])}</text>',
-                f'<text x="{x+20}" y="106" class="small">{esc(project["tagline"])}</text>',
-            ]
-        )
-        for line_index, line in enumerate(wrap_text(project["description"], 46)[:4]):
-            lines.append(f'<text x="{x+20}" y="{139 + line_index * 17}" class="body">{esc(line)}</text>')
-        for line_index, line in enumerate(wrap_text(" · ".join(project["stack"]), 43)[:2]):
-            lines.append(f'<text x="{x+20}" y="{222 + line_index * 16}" class="small">{esc(line)}</text>')
-        button_y = 278
-        repo_url = project.get("repo_url", "")
-        if repo_url:
-            lines.append(
-                f'<a href="{esc(repo_url)}"><rect x="{x+20}" y="{button_y-17}" width="145" height="30" rx="15" fill="#282A30" stroke="#525058"/>'
-                f'<text x="{x+36}" y="{button_y+2}" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="{ACCENT}">VIEW REPOSITORY ↗</text></a>'
-            )
-        live_url = project.get("live_url", "")
-        if live_url:
-            lines.append(
-                f'<a href="{esc(live_url)}"><text x="{x+183}" y="{button_y+2}" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="{TEXT}">LIVE DEMO ↗</text></a>'
-            )
-    write_svg("projects.svg", lines)
-
-
-def write_achievements():
-    lines = svg_open(
-        1200,
-        238,
-        "Leadership and documented achievements",
-        "Leadership and participation highlights provided in the profile information.",
-    )
-    for index, achievement in enumerate(CFG["achievements"]):
-        x = 25 + index * 390
-        color = ("#F2A65A", "#B875C8", "#66B8AE")[index % 3]
-        lines.extend(
-            [
-                f'<rect x="{x}" y="22" width="370" height="194" rx="17" fill="{PANEL}" stroke="#393B42"/>',
-                f'<path d="M{x+25} 45 l12 -7 12 7 v14 l-12 7 -12 -7z" fill="{color}" fill-opacity=".2" stroke="{color}"/>',
-                f'<text x="{x+62}" y="57" class="label">{esc(achievement["year"])}</text>',
-                f'<text x="{x+20}" y="95" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="{TEXT}">{esc(achievement["title"])}</text>',
-            ]
-        )
-        for line_index, line in enumerate(wrap_text(achievement["detail"], 49)[:4]):
-            lines.append(f'<text x="{x+20}" y="{126 + line_index * 17}" class="body">{esc(line)}</text>')
-    write_svg("achievements.svg", lines)
-
-
 def main():
     write_hero()
     write_education()
-    write_tech()
-    write_projects()
-    write_achievements()
+    import design
+    design.tech(svg_open, write_svg, esc)
+    design.projects(CFG, svg_open, write_svg, esc, wrap_text)
+    design.trophies(svg_open, write_svg, esc)
+    design.achievements(svg_open, write_svg, esc)
+    design.competitive(CFG, svg_open, write_svg, esc)
     ensure_live_asset_fallbacks()
     user = api_data()
     write_stats(user)
     write_activity(user)
+    write_snake(user)
+    write_contribution_dashboard(user)
+    write_activity_chart(user)
     write_contribution_blocks(user)
+    import animations
+    animations.write_contribution_gifs(user, OUT)
     write_languages(user)
-    print("Generated animated profile SVGs in dist/")
+    print("Generated animated profile SVGs in profile-assets/")
 
 
 if __name__ == "__main__":
