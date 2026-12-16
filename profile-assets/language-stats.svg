@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="225" viewBox="0 0 1200 225" role="img" aria-labelledby="title desc">
+<title id="title">Public repository language mix</title>
+<desc id="desc">Programming-language byte totals aggregated from the languages GitHub reports for public repositories owned by this profile.</desc>
+<defs>
+<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F3C34E"/><stop offset="1" stop-color="#F29B38"/></linearGradient>
+<radialGradient id="hero-glow"><stop stop-color="#F3C34E" stop-opacity=".2"/><stop offset="1" stop-color="#101322" stop-opacity="0"/></radialGradient>
+<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>
+<style>
+.label{font:600 11px Arial,sans-serif;fill:#A9B0C1;letter-spacing:1.35px}
+.small{font:12px Arial,sans-serif;fill:#A9B0C1}
+.body{font:13px Arial,sans-serif;fill:#A9B0C1}
+.value{font:700 29px Arial,sans-serif;fill:#F5F3ED}
+.title{font:700 21px Arial,sans-serif;fill:#F5F3ED}
+.float{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="223" rx="22" fill="#101322" stroke="#3A435A"/>
+<text x="30" y="37" class="label">LANGUAGE MIX · PUBLIC REPOSITORY CODE SIZE</text>
+<text x="32" y="82" class="small">Python</text>
+<rect x="190" y="69" width="510" height="11" rx="5.5" fill="#252D42"/>
+<rect x="190" y="69" width="505" height="11" rx="5.5" fill="url(#accent-gradient)"/>
+<text x="720" y="79" class="small">8,267,991 bytes</text>
+<text x="32" y="111" class="small">C++</text>
+<rect x="190" y="98" width="510" height="11" rx="5.5" fill="#252D42"/>
+<rect x="190" y="98" width="399" height="11" rx="5.5" fill="url(#accent-gradient)"/>
+<text x="720" y="108" class="small">6,533,894 bytes</text>
+<text x="32" y="140" class="small">TypeScript</text>
+<rect x="190" y="127" width="510" height="11" rx="5.5" fill="#252D42"/>
+<rect x="190" y="127" width="317" height="11" rx="5.5" fill="url(#accent-gradient)"/>
+<text x="720" y="137" class="small">5,189,353 bytes</text>
+<text x="32" y="169" class="small">JavaScript</text>
+<rect x="190" y="156" width="510" height="11" rx="5.5" fill="#252D42"/>
+<rect x="190" y="156" width="134" height="11" rx="5.5" fill="url(#accent-gradient)"/>
+<text x="720" y="166" class="small">2,199,307 bytes</text>
+<text x="32" y="198" class="small">C</text>
+<rect x="190" y="185" width="510" height="11" rx="5.5" fill="#252D42"/>
+<rect x="190" y="185" width="12" height="11" rx="5.5" fill="url(#accent-gradient)"/>
+<text x="720" y="195" class="small">203,020 bytes</text>
+<text x="32" y="216" class="small">Based on GitHub language byte totals; not a measure of skill or proficiency.</text>
+</svg>

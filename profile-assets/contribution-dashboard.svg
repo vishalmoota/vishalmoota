@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+<title id="title">Contribution dashboard</title>
+<desc id="desc">Contribution total and streaks within the queried 12-month window.</desc>
+<defs>
+<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F3C34E"/><stop offset="1" stop-color="#F29B38"/></linearGradient>
+<radialGradient id="hero-glow"><stop stop-color="#F3C34E" stop-opacity=".2"/><stop offset="1" stop-color="#101322" stop-opacity="0"/></radialGradient>
+<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>
+<style>
+.label{font:600 11px Arial,sans-serif;fill:#A9B0C1;letter-spacing:1.35px}
+.small{font:12px Arial,sans-serif;fill:#A9B0C1}
+.body{font:13px Arial,sans-serif;fill:#A9B0C1}
+.value{font:700 29px Arial,sans-serif;fill:#F5F3ED}
+.title{font:700 21px Arial,sans-serif;fill:#F5F3ED}
+.float{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="208" rx="22" fill="#101322" stroke="#3A435A"/>
+<text x="30" y="38" class="label">CONTRIBUTION PULSE / ROLLING WINDOW</text>
+<rect x="30" y="56" width="368" height="124" rx="16" fill="#252D42" stroke="#3A435A"/>
+<circle cx="78" cy="118" r="25" fill="none" stroke="#F3C34E" stroke-width="3" stroke-dasharray="115 42" class="pulse"/>
+<text x="117" y="86" class="label">CONTRIBUTIONS</text>
+<text x="117" y="124" class="value">28</text>
+<text x="117" y="151" class="small">2025-12-16 – 2026-12-16</text>
+<rect x="420" y="56" width="368" height="124" rx="16" fill="#252D42" stroke="#3A435A"/>
+<circle cx="468" cy="118" r="25" fill="none" stroke="#F3C34E" stroke-width="3" stroke-dasharray="115 42" class="pulse"/>
+<text x="507" y="86" class="label">CURRENT STREAK</text>
+<text x="507" y="124" class="value">1 day</text>
+<text x="507" y="151" class="small">2026-12-16 – 2026-12-16</text>
+<rect x="810" y="56" width="368" height="124" rx="16" fill="#252D42" stroke="#3A435A"/>
+<circle cx="858" cy="118" r="25" fill="none" stroke="#F3C34E" stroke-width="3" stroke-dasharray="115 42" class="pulse"/>
+<text x="897" y="86" class="label">LONGEST STREAK</text>
+<text x="897" y="124" class="value">2 days</text>
+<text x="897" y="151" class="small">2026-03-28 – 2026-03-29</text>
+<text x="30" y="199" class="small">Streaks are limited to the displayed window; today may still be in progress.</text>
+</svg>

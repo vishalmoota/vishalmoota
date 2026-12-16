@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">GitHub profile statistics</title>
+<desc id="desc">Live public repository, follower, commit, pull request and issue counts from GitHub.</desc>
+<defs>
+<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F3C34E"/><stop offset="1" stop-color="#F29B38"/></linearGradient>
+<radialGradient id="hero-glow"><stop stop-color="#F3C34E" stop-opacity=".2"/><stop offset="1" stop-color="#101322" stop-opacity="0"/></radialGradient>
+<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>
+<style>
+.label{font:600 11px Arial,sans-serif;fill:#A9B0C1;letter-spacing:1.35px}
+.small{font:12px Arial,sans-serif;fill:#A9B0C1}
+.body{font:13px Arial,sans-serif;fill:#A9B0C1}
+.value{font:700 29px Arial,sans-serif;fill:#F5F3ED}
+.title{font:700 21px Arial,sans-serif;fill:#F5F3ED}
+.float{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="298" rx="22" fill="#101322" stroke="#3A435A"/>
+<text x="30" y="39" class="label">GITHUB PROFILE SNAPSHOT · 16 DEC 2026 UTC</text>
+<rect x="30" y="58" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
+<rect x="30" y="58" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
+<text x="48" y="83" class="label">PUBLIC REPOSITORIES</text>
+<text x="48" y="120" class="value">8</text>
+<text x="178" y="117" class="small">current public total</text>
+<rect x="424" y="58" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
+<rect x="424" y="58" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
+<text x="442" y="83" class="label">STARS EARNED</text>
+<text x="442" y="120" class="value">0</text>
+<text x="572" y="117" class="small">across public repositories</text>
+<rect x="818" y="58" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
+<rect x="818" y="58" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
+<text x="836" y="83" class="label">FOLLOWERS</text>
+<text x="836" y="120" class="value">1</text>
+<text x="966" y="117" class="small">current public profile</text>
+<rect x="30" y="158" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
+<rect x="30" y="158" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
+<text x="48" y="183" class="label">COMMITS</text>
+<text x="48" y="220" class="value">22</text>
+<text x="178" y="217" class="small">last 12 months</text>
+<rect x="424" y="158" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
+<rect x="424" y="158" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
+<text x="442" y="183" class="label">PULL REQUESTS</text>
+<text x="442" y="220" class="value">0</text>
+<text x="572" y="217" class="small">last 12 months</text>
+<rect x="818" y="158" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
+<rect x="818" y="158" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
+<text x="836" y="183" class="label">ISSUES</text>
+<text x="836" y="220" class="value">0</text>
+<text x="966" y="217" class="small">last 12 months</text>
+<text x="31" y="274" class="small">28 total contributions in the last 12 months · Counts are queried from GitHub, not hardcoded.</text>
+</svg>
