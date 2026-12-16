@@ -1,0 +1,43 @@
+name: Refresh profile cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 2 * * *" # Daily at 02:37 UTC
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - "README.md"
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate profile SVG cards
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python profile/render.py
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-dark
+      - name: Commit generated assets when changed
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh GitHub profile cards"
+          file_pattern: "dist/*.svg"

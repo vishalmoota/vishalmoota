@@ -1,0 +1,70 @@
+{
+  "username": "vishalmoota",
+  "display_name": "Vishal Moota",
+  "headline": "Full-Stack Developer | Computer Engineering Student",
+  "subtitle": "Building practical software with clean interfaces and reliable backends",
+  "email": "vishalmoota2005@gmail.com",
+  "college": "Watumull Institute of Technology and Engineering",
+  "cgpa": "9.33",
+  "accent": "#F2A65A",
+  "background": "#101114",
+  "panel": "#191B20",
+  "muted": "#A7ABB4",
+  "text": "#F4F1EB",
+  "linkedin_url": "",
+  "projects": [
+    {
+      "name": "VitalSense",
+      "tagline": "Contactless Vital Signs Monitor",
+      "description": "Real-time vitals dashboard with webcam streaming UI, facial tracking overlays, WebSocket updates and user-specific history.",
+      "stack": [
+        "React",
+        "FastAPI",
+        "WebSockets",
+        "MongoDB"
+      ],
+      "repo_url": ""
+    },
+    {
+      "name": "CodeQuest",
+      "tagline": "Gamified Coding Learning Platform",
+      "description": "Progressive coding challenges with JWT authentication, automatic level unlocks, XP rewards and achievement badges.",
+      "stack": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "repo_url": ""
+    },
+    {
+      "name": "E-Placement Portal",
+      "tagline": "College Recruitment Management System",
+      "description": "Role-based placement portal with job updates, resume uploads, application tracking and an admin dashboard.",
+      "stack": [
+        "Firebase",
+        "JavaScript",
+        "Node.js",
+        "Express"
+      ],
+      "repo_url": ""
+    }
+  ],
+  "achievements": [
+    {
+      "title": "CSI Technical Co-Head",
+      "detail": "Organized technical events and supported delivery of the 24-hour Hackverse 2.0 hackathon.",
+      "year": "2025\u201326"
+    },
+    {
+      "title": "NEC \u2014 IIT Bombay Finalist",
+      "detail": "Selected as a finalist through the E-Cell committee.",
+      "year": "2025"
+    },
+    {
+      "title": "Hackathon Finalist",
+      "detail": "Hack To Crack 2.0 \u00b7 SYN3RGY 3.0 \u00b7 HackCelestial 3.0",
+      "year": "2025\u201326"
+    }
+  ]
+}

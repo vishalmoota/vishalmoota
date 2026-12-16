@@ -1,102 +1,109 @@
-<!-- Top Wavy SVG -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VishalMoota/VishalMoota/main/wave-top.svg" alt="wave top" width="100%" />
+<div align="center">
+
+<img src="dist/hero.svg" alt="Vishal Moota — Full-Stack Developer" width="100%"/>
+
+<p>
+<a href="mailto:vishalmoota2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D97757?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/vishalmoota"><img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
-<!-- Animated Header -->
-<h1 align="center">Hi there 👋, I'm <span style="color:#6C63FF">Vishal Moota</span></h1>
-<h3 align="center">💻 A passionate Computer Engineering student & Full Stack Developer</h3>
+**Computer Engineering student · Full-Stack Developer · Software Engineering**
 
-<!-- Typing SVG -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&color=6C63FF&width=500&lines=Frontend+Developer;Full+Stack+Web+Development;Passionate+Problem+Solver;Always+learning+something+new" alt="Typing SVG" />
-</p>
+*Building practical web applications with thoughtful interfaces, reliable APIs and data-driven features.*
+
+</div>
+
+---
+
+## About
+
+I'm a Computer Engineering student at **Watumull Institute of Technology and Engineering** with a **9.33 CGPA**, focused on full-stack software development.
+
+I enjoy turning ideas into usable products — from responsive React interfaces and interactive dashboards to REST APIs, real-time communication and database-backed applications. I care about readable code, useful documentation and solving practical problems.
+
+- **Currently focused on:** Full-stack development, backend engineering and problem-solving
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS
+- **Backend:** Node.js, Express.js, FastAPI, REST APIs, WebSockets
+- **Data:** MongoDB, Mongoose, MySQL, Firebase
+- **Career direction:** Software Engineering / Full-Stack Development
+
+---
+
+## Technology Stack
+
+<img src="dist/tech-stack.svg" alt="Animated technology stack" width="100%"/>
+
+<details>
+<summary><strong>Technology list</strong></summary>
+
+| Area | Technologies |
+|---|---|
+| Languages | C, Java, Python, JavaScript, TypeScript, SQL |
+| Frontend | React.js, Vite, HTML5, CSS3, Tailwind CSS, Framer Motion, React Router, Recharts |
+| Backend | Node.js, Express.js, FastAPI, REST APIs, WebSockets |
+| Databases & Auth | MongoDB, Mongoose, MySQL, Firebase, JWT, bcryptjs |
+| AI / ML | Machine Learning, NLP, Computer Vision, OpenCV, MediaPipe, NumPy, SciPy |
+| Tools | Git, GitHub, Docker, Vercel, VS Code |
+
+</details>
+
+---
+
+## Featured Projects
+
+<img src="dist/projects.svg" alt="Featured projects" width="100%"/>
+
+### VitalSense — Contactless Vital Signs Monitor
+A real-time monitoring dashboard displaying heart rate, HRV, respiration, stress and fatigue metrics. Includes webcam-streaming UI, facial-tracking overlays, live visualizations, WebSocket updates and user-specific history.
+
+**Stack:** React.js · Vite · Tailwind CSS · Framer Motion · Recharts · React Router · FastAPI · WebSockets · MongoDB
+
+### CodeQuest — Gamified Coding Learning Platform
+A gamified learning platform with progressive programming challenges, reusable challenge and dashboard components, JWT authentication, automated level unlocking, XP rewards and achievement badges.
+
+**Stack:** React.js · Vite · Tailwind CSS · Node.js · Express.js · MongoDB · JWT · Monaco Editor
+
+### E-Placement Portal — College Recruitment Management System
+A role-based placement portal for students and faculty, with job updates, resume uploads, application tracking and an admin dashboard.
+
+**Stack:** Firebase · JavaScript · Node.js · Express.js · HTML · CSS · Tailwind CSS
+
+
+---
+
+## GitHub Analytics
+
+<img src="dist/github-stats.svg" alt="GitHub statistics" width="100%"/>
+
+<img src="dist/contributions.svg" alt="Contribution activity" width="100%"/>
+
+<div align="center">
+<img src="dist/github-contribution-grid-snake.svg" alt="Animated contribution graph snake" width="100%"/>
+</div>
+
+<sub>Stats are generated from GitHub's API. Contribution data depends on GitHub's visibility and attribution rules.</sub>
+
+---
+
+## Achievements & Leadership
+
+<img src="dist/achievements.svg" alt="Achievements and leadership" width="100%"/>
+
+- **Technical Co-Head — CSI Committee (2025–26):** Helped organize technical events and coding competitions, including the 24-hour Hackverse 2.0 hackathon; supported participant selection and team operations.
+- **Technical Member — E-Cell Committee (2025–26):** Selected as a finalist for NEC, IIT Bombay (2025).
+- **Hackathon Finalist:** Shortlisted for the final round at Hack To Crack 2.0 (ViMEET), SYN3RGY 3.0 (DJSCE) and HackCelestial 3.0 (Pillai University).
+
+---
+
+## Let's Connect
+
+I'm interested in opportunities where I can contribute to software engineering teams, learn from real-world systems and build useful products.
 
 <p align="center">
-  <a href="https://github.com/VishalMoota"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/vishal-moota/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:vishalmoota2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=VishalMoota&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="Profile Views" />
+<a href="mailto:vishalmoota2005@gmail.com">Email</a> ·
+<a href="https://github.com/vishalmoota">GitHub</a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
-
-🎓 I'm a **Third-Year Computer Engineering Student** at *Watumull Institute of Technology and Engineering*  
-🌐 Passionate about building clean, efficient web apps with real-world use  
-🚀 Currently working on: MERN stack, DSA, and solving real-life tech challenges  
-🎯 Career Goal: To become a creative and impactful Full Stack Developer  
-
----
-
-## 🛠️ My Tech Stack
-
-### 🌐 Languages & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,cpp,c,mysql" />
-</p>
-
-### ⚙️ Frameworks & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,git,github,vscode" />
-</p>
-
----
-
-## 📈 GitHub Stats & Streak
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VishalMoota&show_icons=true&theme=tokyonight&hide_border=false" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VishalMoota&theme=tokyonight&hide_border=false" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishalMoota&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🚀 Projects
-
-| Project | Description | Tech Stack |
-|--------|-------------|------------|
-| 🎯 **Campus Connect - Chat App** | Real-time group chat app with dynamic room features | `Socket.IO`, `Node.js`, `Express.js`, `HTML`, `CSS`, `JavaScript` |
-| 🍽️ **Foodora - Restaurant Web App** | Restaurant site with menu, booking, billing, OTP, Telegram alerts | `HTML`, `CSS`, `JavaScript`, `Google Apps Script`, `Telegram Bot API`, `Vercel` |
-
----
-
-## 🎓 Education & Certifications
-
-- 🎓 **B.E. in Computer Engineering** (2023–2027)  
-  *Watumull Institute of Technology and Engineering*  
-- ✅ Full Stack Web Development (MERN)  
-- ✅ Core Java Programming  
-- ✅ MySQL Database
-- ✅ CGPA:9.48
-
----
-
-## 🏆 Hackathons & Activities
-
-- 🛠️ Participant – **Hack to Crack 2.0** (Vishwaniketan Institute – National Level)  
-- 💼 Member – **E-Cell Committee**, Watumull Institute  
-- 🧪 Contributor – **NEC 2025 IIT Bombay Challenge**
-
----
-
-## 🤝 Connect with Me
-
-<p align="center">
-  <a href="mailto:vishalmoota2005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/vishal-moota/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/VishalMoota"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
----
-
-<!-- Bottom Wavy SVG -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VishalMoota/VishalMoota/main/wave-bottom.svg" alt="wave bottom" width="100%" />
-</p>
-
-
+<div align="center"><sub>Charcoal visual system · Automatically refreshed with GitHub Actions</sub></div>
