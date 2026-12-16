@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+<title id="title">Contribution block stream</title>
+<desc id="desc">This animation is built from real contribution days. No synthetic activity is displayed.</desc>
+<defs>
+<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F2A65A"/><stop offset="1" stop-color="#B875C8"/></linearGradient>
+<radialGradient id="hero-glow"><stop stop-color="#F2A65A" stop-opacity=".2"/><stop offset="1" stop-color="#101114" stop-opacity="0"/></radialGradient>
+<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>
+<style>
+.label{font:600 11px Arial,sans-serif;fill:#A7ABB4;letter-spacing:1.35px}
+.small{font:12px Arial,sans-serif;fill:#A7ABB4}
+.body{font:13px Arial,sans-serif;fill:#A7ABB4}
+.value{font:700 29px Arial,sans-serif;fill:#F4F1EB}
+.title{font:700 21px Arial,sans-serif;fill:#F4F1EB}
+.float{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="178" rx="22" fill="#101114" stroke="#34363D"/>
+<text x="32" y="52" class="label">CONTRIBUTION BLOCK STREAM · AWAITING LIVE DATA</text>
+<text x="32" y="99" class="body">This animation is built from real contribution days. No synthetic activity is displayed.</text>
+</svg>

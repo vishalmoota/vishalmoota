@@ -1,28 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Technology stack"><title>Technology stack</title><defs><style>.label{font:600 11px Arial;fill:#A7ABB4;letter-spacing:1px}.small{font:12px Arial;fill:#A7ABB4}.value{font:700 27px Arial;fill:#F4F1EB}.float{animation:float 4s ease-in-out infinite}.pulse{animation:pulse 3s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}</style></defs><rect x="1" y="1" width="1198" height="338" rx="22" fill="#101114" stroke="#34363D"/>
-<text x="34" y="45" class="label">LANGUAGES</text>
-<g class="float" style="animation-delay:0.0s"><rect x="34" y="61" width="100" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="48" cy="78" r="3" fill="#F2A65A"/><text x="59" y="82" class="small">JavaScript</text></g>
-<g class="float" style="animation-delay:0.16s"><rect x="145" y="61" width="100" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="159" cy="78" r="3" fill="#F2A65A"/><text x="170" y="82" class="small">TypeScript</text></g>
-<g class="float" style="animation-delay:0.32s"><rect x="256" y="61" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="270" cy="78" r="3" fill="#F2A65A"/><text x="281" y="82" class="small">Python</text></g>
-<g class="float" style="animation-delay:0.48s"><rect x="342" y="61" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="356" cy="78" r="3" fill="#F2A65A"/><text x="367" y="82" class="small">Java</text></g>
-<g class="float" style="animation-delay:0.64s"><rect x="428" y="61" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="442" cy="78" r="3" fill="#F2A65A"/><text x="453" y="82" class="small">C</text></g>
-<g class="float" style="animation-delay:0.0s"><rect x="514" y="61" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="528" cy="78" r="3" fill="#F2A65A"/><text x="539" y="82" class="small">SQL</text></g>
-<text x="34" y="123" class="label">FRONTEND</text>
-<g class="float" style="animation-delay:0.0s"><rect x="34" y="139" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="48" cy="156" r="3" fill="#F2A65A"/><text x="59" y="160" class="small">React</text></g>
-<g class="float" style="animation-delay:0.16s"><rect x="120" y="139" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="134" cy="156" r="3" fill="#F2A65A"/><text x="145" y="160" class="small">Vite</text></g>
-<g class="float" style="animation-delay:0.32s"><rect x="206" y="139" width="114" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="220" cy="156" r="3" fill="#F2A65A"/><text x="231" y="160" class="small">Tailwind CSS</text></g>
-<g class="float" style="animation-delay:0.48s"><rect x="331" y="139" width="121" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="345" cy="156" r="3" fill="#F2A65A"/><text x="356" y="160" class="small">Framer Motion</text></g>
-<g class="float" style="animation-delay:0.64s"><rect x="463" y="139" width="86" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="477" cy="156" r="3" fill="#F2A65A"/><text x="488" y="160" class="small">Recharts</text></g>
-<text x="34" y="201" class="label">BACKEND & DATA</text>
-<g class="float" style="animation-delay:0.0s"><rect x="34" y="217" width="79" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="48" cy="234" r="3" fill="#F2A65A"/><text x="59" y="238" class="small">Node.js</text></g>
-<g class="float" style="animation-delay:0.16s"><rect x="124" y="217" width="79" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="138" cy="234" r="3" fill="#F2A65A"/><text x="149" y="238" class="small">Express</text></g>
-<g class="float" style="animation-delay:0.32s"><rect x="214" y="217" width="79" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="228" cy="234" r="3" fill="#F2A65A"/><text x="239" y="238" class="small">FastAPI</text></g>
-<g class="float" style="animation-delay:0.48s"><rect x="304" y="217" width="79" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="318" cy="234" r="3" fill="#F2A65A"/><text x="329" y="238" class="small">MongoDB</text></g>
-<g class="float" style="animation-delay:0.64s"><rect x="394" y="217" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="408" cy="234" r="3" fill="#F2A65A"/><text x="419" y="238" class="small">MySQL</text></g>
-<g class="float" style="animation-delay:0.0s"><rect x="480" y="217" width="86" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="494" cy="234" r="3" fill="#F2A65A"/><text x="505" y="238" class="small">Firebase</text></g>
-<text x="34" y="279" class="label">ENGINEERING TOOLS</text>
-<g class="float" style="animation-delay:0.0s"><rect x="34" y="295" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="48" cy="312" r="3" fill="#F2A65A"/><text x="59" y="316" class="small">Git</text></g>
-<g class="float" style="animation-delay:0.16s"><rect x="120" y="295" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="134" cy="312" r="3" fill="#F2A65A"/><text x="145" y="316" class="small">GitHub</text></g>
-<g class="float" style="animation-delay:0.32s"><rect x="206" y="295" width="75" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="220" cy="312" r="3" fill="#F2A65A"/><text x="231" y="316" class="small">Docker</text></g>
-<g class="float" style="animation-delay:0.48s"><rect x="292" y="295" width="93" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="306" cy="312" r="3" fill="#F2A65A"/><text x="317" y="316" class="small">REST APIs</text></g>
-<g class="float" style="animation-delay:0.64s"><rect x="396" y="295" width="100" height="34" rx="17" fill="#191B20" stroke="#F2A65A" stroke-opacity=".45"/><circle cx="410" cy="312" r="3" fill="#F2A65A"/><text x="421" y="316" class="small">WebSockets</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="485" viewBox="0 0 1200 485" role="img" aria-labelledby="title desc">
+<title id="title">Project technology stack</title>
+<desc id="desc">Technologies documented in Vishal Moota&#x27;s VitalSense, CodeQuest and E-Placement Portal project repositories.</desc>
+<defs>
+<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F2A65A"/><stop offset="1" stop-color="#B875C8"/></linearGradient>
+<radialGradient id="hero-glow"><stop stop-color="#F2A65A" stop-opacity=".2"/><stop offset="1" stop-color="#101114" stop-opacity="0"/></radialGradient>
+<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>
+<style>
+.label{font:600 11px Arial,sans-serif;fill:#A7ABB4;letter-spacing:1.35px}
+.small{font:12px Arial,sans-serif;fill:#A7ABB4}
+.body{font:13px Arial,sans-serif;fill:#A7ABB4}
+.value{font:700 29px Arial,sans-serif;fill:#F4F1EB}
+.title{font:700 21px Arial,sans-serif;fill:#F4F1EB}
+.float{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="483" rx="22" fill="#101114" stroke="#34363D"/>
+<text x="34" y="44" class="label">LANGUAGES &amp; WEB</text>
+<g class="float" style="animation-delay:0.0s"><rect x="34" y="59" width="104" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="49" cy="74.5" r="4" fill="url(#accent-gradient)"/><text x="61" y="79" class="small">JavaScript</text></g>
+<g class="float" style="animation-delay:0.15s"><rect x="148" y="59" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="163" cy="74.5" r="4" fill="url(#accent-gradient)"/><text x="175" y="79" class="small">Python</text></g>
+<g class="float" style="animation-delay:0.3s"><rect x="234" y="59" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="249" cy="74.5" r="4" fill="url(#accent-gradient)"/><text x="261" y="79" class="small">HTML5</text></g>
+<g class="float" style="animation-delay:0.44999999999999996s"><rect x="320" y="59" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="335" cy="74.5" r="4" fill="url(#accent-gradient)"/><text x="347" y="79" class="small">CSS3</text></g>
+<text x="34" y="121" class="label">FRONTEND</text>
+<g class="float" style="animation-delay:0.0s"><rect x="34" y="136" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="49" cy="151.5" r="4" fill="url(#accent-gradient)"/><text x="61" y="156" class="small">React</text></g>
+<g class="float" style="animation-delay:0.15s"><rect x="120" y="136" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="135" cy="151.5" r="4" fill="url(#accent-gradient)"/><text x="147" y="156" class="small">Vite</text></g>
+<g class="float" style="animation-delay:0.3s"><rect x="206" y="136" width="118" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="221" cy="151.5" r="4" fill="url(#accent-gradient)"/><text x="233" y="156" class="small">Tailwind CSS</text></g>
+<g class="float" style="animation-delay:0.44999999999999996s"><rect x="334" y="136" width="125" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="349" cy="151.5" r="4" fill="url(#accent-gradient)"/><text x="361" y="156" class="small">Framer Motion</text></g>
+<g class="float" style="animation-delay:0.6s"><rect x="469" y="136" width="90" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="484" cy="151.5" r="4" fill="url(#accent-gradient)"/><text x="496" y="156" class="small">Recharts</text></g>
+<g class="float" style="animation-delay:0.0s"><rect x="569" y="136" width="118" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="584" cy="151.5" r="4" fill="url(#accent-gradient)"/><text x="596" y="156" class="small">React Router</text></g>
+<g class="float" style="animation-delay:0.15s"><rect x="697" y="136" width="125" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="712" cy="151.5" r="4" fill="url(#accent-gradient)"/><text x="724" y="156" class="small">Monaco Editor</text></g>
+<text x="34" y="198" class="label">BACKEND &amp; DATA</text>
+<g class="float" style="animation-delay:0.0s"><rect x="34" y="213" width="83" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="49" cy="228.5" r="4" fill="url(#accent-gradient)"/><text x="61" y="233" class="small">Node.js</text></g>
+<g class="float" style="animation-delay:0.15s"><rect x="127" y="213" width="83" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="142" cy="228.5" r="4" fill="url(#accent-gradient)"/><text x="154" y="233" class="small">Express</text></g>
+<g class="float" style="animation-delay:0.3s"><rect x="220" y="213" width="83" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="235" cy="228.5" r="4" fill="url(#accent-gradient)"/><text x="247" y="233" class="small">FastAPI</text></g>
+<g class="float" style="animation-delay:0.44999999999999996s"><rect x="313" y="213" width="97" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="328" cy="228.5" r="4" fill="url(#accent-gradient)"/><text x="340" y="233" class="small">REST APIs</text></g>
+<g class="float" style="animation-delay:0.6s"><rect x="420" y="213" width="104" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="435" cy="228.5" r="4" fill="url(#accent-gradient)"/><text x="447" y="233" class="small">WebSockets</text></g>
+<g class="float" style="animation-delay:0.0s"><rect x="534" y="213" width="97" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="549" cy="228.5" r="4" fill="url(#accent-gradient)"/><text x="561" y="233" class="small">Socket.IO</text></g>
+<text x="34" y="275" class="label">DATABASES &amp; AUTH</text>
+<g class="float" style="animation-delay:0.0s"><rect x="34" y="290" width="83" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="49" cy="305.5" r="4" fill="url(#accent-gradient)"/><text x="61" y="310" class="small">MongoDB</text></g>
+<g class="float" style="animation-delay:0.15s"><rect x="127" y="290" width="90" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="142" cy="305.5" r="4" fill="url(#accent-gradient)"/><text x="154" y="310" class="small">Mongoose</text></g>
+<g class="float" style="animation-delay:0.3s"><rect x="227" y="290" width="90" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="242" cy="305.5" r="4" fill="url(#accent-gradient)"/><text x="254" y="310" class="small">Firebase</text></g>
+<g class="float" style="animation-delay:0.44999999999999996s"><rect x="327" y="290" width="97" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="342" cy="305.5" r="4" fill="url(#accent-gradient)"/><text x="354" y="310" class="small">Firestore</text></g>
+<g class="float" style="animation-delay:0.6s"><rect x="434" y="290" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="449" cy="305.5" r="4" fill="url(#accent-gradient)"/><text x="461" y="310" class="small">JWT</text></g>
+<g class="float" style="animation-delay:0.0s"><rect x="520" y="290" width="90" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="535" cy="305.5" r="4" fill="url(#accent-gradient)"/><text x="547" y="310" class="small">bcryptjs</text></g>
+<text x="34" y="352" class="label">COMPUTER VISION</text>
+<g class="float" style="animation-delay:0.0s"><rect x="34" y="367" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="49" cy="382.5" r="4" fill="url(#accent-gradient)"/><text x="61" y="387" class="small">OpenCV</text></g>
+<g class="float" style="animation-delay:0.15s"><rect x="120" y="367" width="97" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="135" cy="382.5" r="4" fill="url(#accent-gradient)"/><text x="147" y="387" class="small">MediaPipe</text></g>
+<g class="float" style="animation-delay:0.3s"><rect x="227" y="367" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="242" cy="382.5" r="4" fill="url(#accent-gradient)"/><text x="254" y="387" class="small">NumPy</text></g>
+<g class="float" style="animation-delay:0.44999999999999996s"><rect x="313" y="367" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="328" cy="382.5" r="4" fill="url(#accent-gradient)"/><text x="340" y="387" class="small">SciPy</text></g>
+<g class="float" style="animation-delay:0.6s"><rect x="399" y="367" width="76" height="31" rx="15.5" fill="#191B20" stroke="#474047"/><circle cx="414" cy="382.5" r="4" fill="url(#accent-gradient)"/><text x="426" y="387" class="small">rPPG</text></g>
+<text x="34" y="462" class="small">Shown because they appear in project documentation — not as proficiency ratings.</text>
 </svg>

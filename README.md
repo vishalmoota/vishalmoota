@@ -1,15 +1,17 @@
 <div align="center">
 
+<img src="https://github.com/vishalmoota.png" alt="Vishal Moota's GitHub avatar" width="112" height="112"/>
+
 <img src="dist/hero.svg" alt="Vishal Moota — Full-Stack Developer" width="100%"/>
 
 <p>
-<a href="mailto:vishalmoota2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D97757?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/vishalmoota"><img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:vishalmoota2005@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-F2A65A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vishal"/></a>
+<a href="https://github.com/vishalmoota"><img src="https://img.shields.io/badge/GitHub-vishalmoota-24262D?style=for-the-badge&logo=github&logoColor=white" alt="Vishal's GitHub profile"/></a>
 </p>
 
-**Computer Engineering student · Full-Stack Developer · Software Engineering**
+**Computer Engineering student · Full-Stack Developer**
 
-*Building practical web applications with thoughtful interfaces, reliable APIs and data-driven features.*
+Building web applications that bring together useful interfaces, backend systems and real-time data.
 
 </div>
 
@@ -17,93 +19,75 @@
 
 ## About
 
-I'm a Computer Engineering student at **Watumull Institute of Technology and Engineering** with a **9.33 CGPA**, focused on full-stack software development.
+I study **Computer Engineering** at **Watumull Institute of Engineering and Technology** (2023–2027) and build full-stack applications. My project work spans React interfaces, Node.js and FastAPI services, database-backed features, real-time communication and a webcam-based computer-vision application.
 
-I enjoy turning ideas into usable products — from responsive React interfaces and interactive dashboards to REST APIs, real-time communication and database-backed applications. I care about readable code, useful documentation and solving practical problems.
-
-- **Currently focused on:** Full-stack development, backend engineering and problem-solving
-- **Frontend:** React, TypeScript, Vite, Tailwind CSS
-- **Backend:** Node.js, Express.js, FastAPI, REST APIs, WebSockets
-- **Data:** MongoDB, Mongoose, MySQL, Firebase
-- **Career direction:** Software Engineering / Full-Stack Development
-
----
+I focus on shipping complete, understandable software: connecting the user experience to the APIs and data that make an application useful.
 
 ## Technology Stack
 
-<img src="dist/tech-stack.svg" alt="Animated technology stack" width="100%"/>
+<img src="dist/tech-stack.svg" alt="Animated technologies used across my documented projects" width="100%"/>
 
-<details>
-<summary><strong>Technology list</strong></summary>
+The technologies shown are drawn from the public documentation for [VitalSense](https://github.com/vishalmoota/vitalsense-ai-monitor), [CodeQuest](https://github.com/vishalmoota/codequest) and [E-Placement Portal](https://github.com/vishalmoota/e-placement-portal). They describe project usage, not proficiency ratings.
 
-| Area | Technologies |
-|---|---|
-| Languages | C, Java, Python, JavaScript, TypeScript, SQL |
-| Frontend | React.js, Vite, HTML5, CSS3, Tailwind CSS, Framer Motion, React Router, Recharts |
-| Backend | Node.js, Express.js, FastAPI, REST APIs, WebSockets |
-| Databases & Auth | MongoDB, Mongoose, MySQL, Firebase, JWT, bcryptjs |
-| AI / ML | Machine Learning, NLP, Computer Vision, OpenCV, MediaPipe, NumPy, SciPy |
-| Tools | Git, GitHub, Docker, Vercel, VS Code |
+## Selected Projects
 
-</details>
+<img src="dist/projects.svg" alt="Animated featured-project cards" width="100%"/>
 
----
+### [VitalSense — Contactless Vital Signs Monitor](https://github.com/vishalmoota/vitalsense-ai-monitor)
 
-## Featured Projects
+A webcam-based rPPG application that estimates physiological metrics and presents them in a real-time dashboard. The project documents face tracking, signal-processing pipelines, WebSocket updates and per-user history.
 
-<img src="dist/projects.svg" alt="Featured projects" width="100%"/>
+**Stack:** React · Vite · FastAPI · WebSockets · MongoDB · MediaPipe · OpenCV
 
-### VitalSense — Contactless Vital Signs Monitor
-A real-time monitoring dashboard displaying heart rate, HRV, respiration, stress and fatigue metrics. Includes webcam-streaming UI, facial-tracking overlays, live visualizations, WebSocket updates and user-specific history.
+### [CodeQuest — Gamified Coding Learning Platform](https://github.com/vishalmoota/codequest)
 
-**Stack:** React.js · Vite · Tailwind CSS · Framer Motion · Recharts · React Router · FastAPI · WebSockets · MongoDB
+A coding-learning platform combining guided courses, in-browser challenges, project tutorials, community features and XP-based progression.
 
-### CodeQuest — Gamified Coding Learning Platform
-A gamified learning platform with progressive programming challenges, reusable challenge and dashboard components, JWT authentication, automated level unlocking, XP rewards and achievement badges.
+**Stack:** React · Vite · Node.js · Express · MongoDB · Mongoose · JWT · Monaco Editor · Socket.IO
 
-**Stack:** React.js · Vite · Tailwind CSS · Node.js · Express.js · MongoDB · JWT · Monaco Editor
+[Open the live demo](https://codequest-one-lovat.vercel.app) · [View the source](https://github.com/vishalmoota/codequest)
 
-### E-Placement Portal — College Recruitment Management System
-A role-based placement portal for students and faculty, with job updates, resume uploads, application tracking and an admin dashboard.
+### [E-Placement Portal](https://github.com/vishalmoota/e-placement-portal)
 
-**Stack:** Firebase · JavaScript · Node.js · Express.js · HTML · CSS · Tailwind CSS
+A placement management system with student and faculty workflows, job listings, application tracking, resume handling and Firebase services.
 
+**Stack:** HTML · Tailwind CSS · JavaScript · Firebase Authentication · Firestore · Cloud Functions
 
----
+## GitHub Activity
 
-## GitHub Analytics
+<img src="dist/github-stats.svg" alt="Live GitHub profile statistics" width="100%"/>
 
-<img src="dist/github-stats.svg" alt="GitHub statistics" width="100%"/>
+<img src="dist/language-stats.svg" alt="Language distribution across public repositories" width="100%"/>
 
-<img src="dist/contributions.svg" alt="Contribution activity" width="100%"/>
+<img src="dist/contributions.svg" alt="GitHub contribution heatmap for approximately the last 12 months" width="100%"/>
+
+<img src="dist/contribution-tetris.svg" alt="Animated contribution blocks based on actual GitHub activity" width="100%"/>
 
 <div align="center">
-<img src="dist/github-contribution-grid-snake.svg" alt="Animated contribution graph snake" width="100%"/>
+<img src="dist/github-contribution-grid-snake.svg" alt="Contribution snake generated from my GitHub activity" width="100%"/>
 </div>
 
-<sub>Stats are generated from GitHub's API. Contribution data depends on GitHub's visibility and attribution rules.</sub>
+<sub>Repository counts, stars, followers, contribution activity and language data come from GitHub. Pull requests, issues and commits are shown for the last 12 months. A contribution streak is omitted rather than approximated.</sub>
+
+## Leadership & Achievements
+
+<img src="dist/achievements.svg" alt="Leadership and achievement cards" width="100%"/>
+
+- **Technical Co-Head, CSI Committee (2025–26):** Supported technical events and the organization of the 24-hour Hackverse 2.0 hackathon.
+- **NEC, IIT Bombay finalist (2025):** Participated as a finalist through the E-Cell committee.
+- **Hackathon finalist:** Hack To Crack 2.0 (ViMEET), SYN3RGY 3.0 (DJSCE) and HackCelestial 3.0 (Pillai University).
+
+## Education
+
+<img src="dist/education.svg" alt="B.E. Computer Engineering at Watumull Institute of Engineering and Technology, 2023 to 2027" width="100%"/>
+
+## Contact
+
+For software engineering opportunities or project conversations:
+
+- **Email:** [vishalmoota2005@gmail.com](mailto:vishalmoota2005@gmail.com)
+- **GitHub:** [github.com/vishalmoota](https://github.com/vishalmoota)
 
 ---
 
-## Achievements & Leadership
-
-<img src="dist/achievements.svg" alt="Achievements and leadership" width="100%"/>
-
-- **Technical Co-Head — CSI Committee (2025–26):** Helped organize technical events and coding competitions, including the 24-hour Hackverse 2.0 hackathon; supported participant selection and team operations.
-- **Technical Member — E-Cell Committee (2025–26):** Selected as a finalist for NEC, IIT Bombay (2025).
-- **Hackathon Finalist:** Shortlisted for the final round at Hack To Crack 2.0 (ViMEET), SYN3RGY 3.0 (DJSCE) and HackCelestial 3.0 (Pillai University).
-
----
-
-## Let's Connect
-
-I'm interested in opportunities where I can contribute to software engineering teams, learn from real-world systems and build useful products.
-
-<p align="center">
-<a href="mailto:vishalmoota2005@gmail.com">Email</a> ·
-<a href="https://github.com/vishalmoota">GitHub</a>
-</p>
-
----
-
-<div align="center"><sub>Charcoal visual system · Automatically refreshed with GitHub Actions</sub></div>
+<div align="center"><sub>Designed in charcoal, amber and violet · Profile visuals refreshed automatically with GitHub Actions</sub></div>

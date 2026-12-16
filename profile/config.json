@@ -1,11 +1,18 @@
 {
   "username": "vishalmoota",
   "display_name": "Vishal Moota",
-  "headline": "Full-Stack Developer | Computer Engineering Student",
+  "headline": "Full-Stack Developer",
   "subtitle": "Building practical software with clean interfaces and reliable backends",
+  "rotating_titles": [
+    "Computer Engineering student",
+    "Building web applications end to end",
+    "Exploring backend systems and computer vision"
+  ],
   "email": "vishalmoota2005@gmail.com",
-  "college": "Watumull Institute of Technology and Engineering",
-  "cgpa": "9.33",
+  "degree": "B.E. Computer Engineering",
+  "college": "Watumull Institute of Engineering and Technology",
+  "academic_period": "2023–2027",
+  "cgpa": "",
   "accent": "#F2A65A",
   "background": "#101114",
   "panel": "#191B20",
@@ -16,38 +23,40 @@
     {
       "name": "VitalSense",
       "tagline": "Contactless Vital Signs Monitor",
-      "description": "Real-time vitals dashboard with webcam streaming UI, facial tracking overlays, WebSocket updates and user-specific history.",
+      "description": "Webcam-based rPPG monitoring with a real-time dashboard, facial tracking, physiological metrics and per-user history.",
       "stack": [
         "React",
+        "Vite",
         "FastAPI",
         "WebSockets",
         "MongoDB"
       ],
-      "repo_url": ""
+      "repo_url": "https://github.com/vishalmoota/vitalsense-ai-monitor"
     },
     {
       "name": "CodeQuest",
       "tagline": "Gamified Coding Learning Platform",
-      "description": "Progressive coding challenges with JWT authentication, automatic level unlocks, XP rewards and achievement badges.",
+      "description": "Guided courses, in-browser coding challenges, project tutorials, community features and XP-based progression.",
       "stack": [
         "React",
         "Node.js",
-        "Express",
-        "MongoDB"
+        "MongoDB",
+        "Socket.IO"
       ],
-      "repo_url": ""
+      "repo_url": "https://github.com/vishalmoota/codequest",
+      "live_url": "https://codequest-one-lovat.vercel.app"
     },
     {
       "name": "E-Placement Portal",
       "tagline": "College Recruitment Management System",
-      "description": "Role-based placement portal with job updates, resume uploads, application tracking and an admin dashboard.",
+      "description": "Role-based placement portal with job listings, application tracking, resume uploads and faculty workflows.",
       "stack": [
         "Firebase",
         "JavaScript",
-        "Node.js",
-        "Express"
+        "Firestore",
+        "Cloud Functions"
       ],
-      "repo_url": ""
+      "repo_url": "https://github.com/vishalmoota/e-placement-portal"
     }
   ],
   "achievements": [
