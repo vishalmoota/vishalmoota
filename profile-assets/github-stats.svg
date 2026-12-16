@@ -37,17 +37,17 @@
 <rect x="30" y="158" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
 <rect x="30" y="158" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
 <text x="48" y="183" class="label">COMMITS</text>
-<text x="48" y="220" class="value">22</text>
+<text x="48" y="220" class="value">23</text>
 <text x="178" y="217" class="small">last 12 months</text>
 <rect x="424" y="158" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
 <rect x="424" y="158" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
 <text x="442" y="183" class="label">PULL REQUESTS</text>
-<text x="442" y="220" class="value">0</text>
+<text x="442" y="220" class="value">1</text>
 <text x="572" y="217" class="small">last 12 months</text>
 <rect x="818" y="158" width="352" height="82" rx="15" fill="#252D42" stroke="#3A435A"/>
 <rect x="818" y="158" width="3" height="82" rx="1.5" fill="url(#accent-gradient)"/>
 <text x="836" y="183" class="label">ISSUES</text>
 <text x="836" y="220" class="value">0</text>
 <text x="966" y="217" class="small">last 12 months</text>
-<text x="31" y="274" class="small">28 total contributions in the last 12 months · Counts are queried from GitHub, not hardcoded.</text>
+<text x="31" y="274" class="small">30 total contributions in the last 12 months · Counts are queried from GitHub, not hardcoded.</text>
 </svg>

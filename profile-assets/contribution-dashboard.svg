@@ -22,7 +22,7 @@
 <rect x="30" y="56" width="368" height="124" rx="16" fill="#252D42" stroke="#3A435A"/>
 <circle cx="78" cy="118" r="25" fill="none" stroke="#F3C34E" stroke-width="3" stroke-dasharray="115 42" class="pulse"/>
 <text x="117" y="86" class="label">CONTRIBUTIONS</text>
-<text x="117" y="124" class="value">28</text>
+<text x="117" y="124" class="value">30</text>
 <text x="117" y="151" class="small">2025-12-16 – 2026-12-16</text>
 <rect x="420" y="56" width="368" height="124" rx="16" fill="#252D42" stroke="#3A435A"/>
 <circle cx="468" cy="118" r="25" fill="none" stroke="#F3C34E" stroke-width="3" stroke-dasharray="115 42" class="pulse"/>
