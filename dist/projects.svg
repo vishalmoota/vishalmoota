@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330"><rect width="1200" height="330" rx="22" fill="#101114"/><g fill="#F4F1EB" font-family="Arial" font-size="22"><text x="50" y="90">VitalSense</text><text x="445" y="90">CodeQuest</text><text x="840" y="90">E-Placement Portal</text></g><g fill="#A7ABB4" font-family="Arial" font-size="14"><text x="50" y="135">Contactless Vital Signs Monitor</text><text x="445" y="135">Gamified Coding Learning Platform</text><text x="840" y="135">College Recruitment Management</text><text x="50" y="190">React · FastAPI · WebSockets · MongoDB</text><text x="445" y="190">React · Node.js · Express · MongoDB</text><text x="840" y="190">Firebase · JavaScript · Node.js · Express</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Featured projects"><title>Featured projects</title><defs><style>.label{font:600 11px Arial;fill:#A7ABB4;letter-spacing:1px}.small{font:12px Arial;fill:#A7ABB4}.value{font:700 27px Arial;fill:#F4F1EB}.float{animation:float 4s ease-in-out infinite}.pulse{animation:pulse 3s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}</style></defs><rect x="1" y="1" width="1198" height="328" rx="22" fill="#101114" stroke="#34363D"/>
+<rect x="30" y="24" width="350" height="282" rx="17" fill="#191B20" stroke="#393B42"/><text x="50" y="57" class="label">01 / FEATURED PROJECT</text><text x="50" y="91" font-family="Arial" font-size="21" font-weight="700" fill="#F4F1EB">VitalSense</text><text x="50" y="117" class="small">Contactless Vital Signs Monitor</text>
+<text x="50" y="151" class="small">Real-time vitals dashboard with webcam</text>
+<text x="50" y="168" class="small">streaming UI, facial tracking overlays,</text>
+<text x="50" y="185" class="small">WebSocket updates and user-specific</text>
+<text x="50" y="202" class="small">history.</text>
+<text x="50" y="237" class="small">React · FastAPI · WebSockets · MongoDB</text>
+<text x="50" y="277" class="small">PROJECT OVERVIEW BELOW</text>
+<rect x="425" y="24" width="350" height="282" rx="17" fill="#191B20" stroke="#393B42"/><text x="445" y="57" class="label">02 / FEATURED PROJECT</text><text x="445" y="91" font-family="Arial" font-size="21" font-weight="700" fill="#F4F1EB">CodeQuest</text><text x="445" y="117" class="small">Gamified Coding Learning Platform</text>
+<text x="445" y="151" class="small">Progressive coding challenges with JWT</text>
+<text x="445" y="168" class="small">authentication, automatic level unlocks, XP</text>
+<text x="445" y="185" class="small">rewards and achievement badges.</text>
+<text x="445" y="237" class="small">React · Node.js · Express · MongoDB</text>
+<text x="445" y="277" class="small">PROJECT OVERVIEW BELOW</text>
+<rect x="820" y="24" width="350" height="282" rx="17" fill="#191B20" stroke="#393B42"/><text x="840" y="57" class="label">03 / FEATURED PROJECT</text><text x="840" y="91" font-family="Arial" font-size="21" font-weight="700" fill="#F4F1EB">E-Placement Portal</text><text x="840" y="117" class="small">College Recruitment Management System</text>
+<text x="840" y="151" class="small">Role-based placement portal with job</text>
+<text x="840" y="168" class="small">updates, resume uploads, application</text>
+<text x="840" y="185" class="small">tracking and an admin dashboard.</text>
+<text x="840" y="237" class="small">Firebase · JavaScript · Node.js · Express</text>
+<text x="840" y="277" class="small">PROJECT OVERVIEW BELOW</text>
+</svg>

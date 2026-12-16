@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230"><rect width="1200" height="230" rx="22" fill="#101114"/><g font-family="Arial"><g fill="#F2A65A" font-size="12"><text x="50" y="62">2025–26</text><text x="440" y="62">2025</text><text x="830" y="62">2025–26</text></g><g fill="#F4F1EB" font-size="18" font-weight="bold"><text x="50" y="99">CSI Technical Co-Head</text><text x="440" y="99">NEC — IIT Bombay Finalist</text><text x="830" y="99">Hackathon Finalist</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Achievements and leadership"><title>Achievements and leadership</title><defs><style>.label{font:600 11px Arial;fill:#A7ABB4;letter-spacing:1px}.small{font:12px Arial;fill:#A7ABB4}.value{font:700 27px Arial;fill:#F4F1EB}.float{animation:float 4s ease-in-out infinite}.pulse{animation:pulse 3s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}</style></defs><rect x="1" y="1" width="1198" height="228" rx="22" fill="#101114" stroke="#34363D"/>
+<rect x="30" y="25" width="350" height="175" rx="17" fill="#191B20" stroke="#393B42"/><circle cx="58" cy="57" r="7" fill="#F2A65A" class="pulse"/><text x="78" y="61" class="label">2025–26</text><text x="50" y="99" font-family="Arial" font-size="18" font-weight="700" fill="#F4F1EB">CSI Technical Co-Head</text>
+<text x="50" y="132" class="small">Organized technical events and supported</text>
+<text x="50" y="149" class="small">delivery of the 24-hour Hackverse 2.0</text>
+<text x="50" y="166" class="small">hackathon.</text>
+<rect x="420" y="25" width="350" height="175" rx="17" fill="#191B20" stroke="#393B42"/><circle cx="448" cy="57" r="7" fill="#F2A65A" class="pulse"/><text x="468" y="61" class="label">2025</text><text x="440" y="99" font-family="Arial" font-size="18" font-weight="700" fill="#F4F1EB">NEC — IIT Bombay Finalist</text>
+<text x="440" y="132" class="small">Selected as a finalist through the E-Cell</text>
+<text x="440" y="149" class="small">committee.</text>
+<rect x="810" y="25" width="350" height="175" rx="17" fill="#191B20" stroke="#393B42"/><circle cx="838" cy="57" r="7" fill="#F2A65A" class="pulse"/><text x="858" y="61" class="label">2025–26</text><text x="830" y="99" font-family="Arial" font-size="18" font-weight="700" fill="#F4F1EB">Hackathon Finalist</text>
+<text x="830" y="132" class="small">Hack To Crack 2.0 · SYN3RGY 3.0 ·</text>
+<text x="830" y="149" class="small">HackCelestial 3.0</text>
+</svg>
