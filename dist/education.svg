@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="175" viewBox="0 0 1200 175" role="img" aria-labelledby="title desc">
+<title id="title">Education</title>
+<desc id="desc">Bachelor of Engineering in Computer Engineering at Watumull Institute of Engineering and Technology, 2023 to 2027.</desc>
+<defs>
+<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F2A65A"/><stop offset="1" stop-color="#B875C8"/></linearGradient>
+<radialGradient id="hero-glow"><stop stop-color="#F2A65A" stop-opacity=".2"/><stop offset="1" stop-color="#101114" stop-opacity="0"/></radialGradient>
+<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>
+<style>
+.label{font:600 11px Arial,sans-serif;fill:#A7ABB4;letter-spacing:1.35px}
+.small{font:12px Arial,sans-serif;fill:#A7ABB4}
+.body{font:13px Arial,sans-serif;fill:#A7ABB4}
+.value{font:700 29px Arial,sans-serif;fill:#F4F1EB}
+.title{font:700 21px Arial,sans-serif;fill:#F4F1EB}
+.float{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="173" rx="22" fill="#101114" stroke="#34363D"/>
+<circle cx="92" cy="87" r="36" fill="#191B20" stroke="url(#accent-gradient)" stroke-width="2"/>
+<text x="92" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#F2A65A">BE</text>
+<text x="156" y="70" class="label">EDUCATION</text>
+<text x="156" y="101" class="title">B.E. Computer Engineering</text>
+<text x="156" y="127" class="body">Watumull Institute of Engineering and Technology</text>
+<text x="156" y="149" class="small">2023–2027</text>
+</svg>

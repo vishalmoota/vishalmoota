@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="315" viewBox="0 0 1200 315" role="img" aria-labelledby="title desc">
+<title id="title">Leadership and participation cabinet</title>
+<desc id="desc">Decorative trophies represent documented roles and finalist participation, not prize placements.</desc>
+<defs>
+<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F3C34E"/><stop offset="1" stop-color="#F29B38"/></linearGradient>
+<radialGradient id="hero-glow"><stop stop-color="#F3C34E" stop-opacity=".2"/><stop offset="1" stop-color="#101322" stop-opacity="0"/></radialGradient>
+<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>
+<style>
+.label{font:600 11px Arial,sans-serif;fill:#A9B0C1;letter-spacing:1.35px}
+.small{font:12px Arial,sans-serif;fill:#A9B0C1}
+.body{font:13px Arial,sans-serif;fill:#A9B0C1}
+.value{font:700 29px Arial,sans-serif;fill:#F5F3ED}
+.title{font:700 21px Arial,sans-serif;fill:#F5F3ED}
+.float{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="313" rx="22" fill="#101322" stroke="#3A435A"/>
+<text x="40" y="46" class="title">Leadership &amp; participation cabinet</text>
+<text x="40" y="70" class="small">A record of roles and finalist selections — metallic finishes are decorative, not rankings.</text>
+<defs><linearGradient id="metal0" x2="1" y2="1"><stop stop-color="#FBE58A"/><stop offset=".5" stop-color="#B87816"/><stop offset="1" stop-color="#FBE58A"/></linearGradient></defs>
+<rect x="35" y="92" width="214" height="190" rx="17" fill="#1B2235" stroke="#3A435A"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.0s" repeatCount="indefinite"/>
+<path d="M109 125 C82 118 87 158 114 157 M174 125 C201 118 196 158 169 157" fill="none" stroke="#FBE58A" stroke-width="5"/>
+<path d="M105 117 H179 L171 155 Q165 175 142 177 Q119 175 113 155 Z" fill="url(#metal0)" stroke="#FBE58A" stroke-width="2"/>
+<path d="M142 176 V190 M120 198 H164" stroke="#FBE58A" stroke-width="7" stroke-linecap="round"/>
+<path d="M119 202 L165 202 L173 213 L165 225 H119 L111 213 Z" fill="#30394b" stroke="#B87816"/>
+</g>
+<text x="142" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#F5F3ED">CSI CO-HEAD</text>
+<text x="142" y="263" text-anchor="middle" class="small">Technical leadership · 2025–26</text>
+<defs><linearGradient id="metal1" x2="1" y2="1"><stop stop-color="#D9E0E8"/><stop offset=".5" stop-color="#68798D"/><stop offset="1" stop-color="#D9E0E8"/></linearGradient></defs>
+<rect x="267" y="92" width="214" height="190" rx="17" fill="#1B2235" stroke="#3A435A"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.4s" repeatCount="indefinite"/>
+<path d="M341 125 C314 118 319 158 346 157 M406 125 C433 118 428 158 401 157" fill="none" stroke="#D9E0E8" stroke-width="5"/>
+<path d="M337 117 H411 L403 155 Q397 175 374 177 Q351 175 345 155 Z" fill="url(#metal1)" stroke="#D9E0E8" stroke-width="2"/>
+<path d="M374 176 V190 M352 198 H396" stroke="#D9E0E8" stroke-width="7" stroke-linecap="round"/>
+<path d="M351 202 L397 202 L405 213 L397 225 H351 L343 213 Z" fill="#30394b" stroke="#68798D"/>
+</g>
+<text x="374" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#F5F3ED">HACKVERSE 2.0</text>
+<text x="374" y="263" text-anchor="middle" class="small">24-hour organizer · CSI committee</text>
+<defs><linearGradient id="metal2" x2="1" y2="1"><stop stop-color="#F4B987"/><stop offset=".5" stop-color="#98552D"/><stop offset="1" stop-color="#F4B987"/></linearGradient></defs>
+<rect x="499" y="92" width="214" height="190" rx="17" fill="#1B2235" stroke="#3A435A"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" repeatCount="indefinite"/>
+<path d="M573 125 C546 118 551 158 578 157 M638 125 C665 118 660 158 633 157" fill="none" stroke="#F4B987" stroke-width="5"/>
+<path d="M569 117 H643 L635 155 Q629 175 606 177 Q583 175 577 155 Z" fill="url(#metal2)" stroke="#F4B987" stroke-width="2"/>
+<path d="M606 176 V190 M584 198 H628" stroke="#F4B987" stroke-width="7" stroke-linecap="round"/>
+<path d="M583 202 L629 202 L637 213 L629 225 H583 L575 213 Z" fill="#30394b" stroke="#98552D"/>
+</g>
+<text x="606" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#F5F3ED">NEC IIT BOMBAY</text>
+<text x="606" y="263" text-anchor="middle" class="small">Finalist participation · 2025</text>
+<defs><linearGradient id="metal3" x2="1" y2="1"><stop stop-color="#FBE58A"/><stop offset=".5" stop-color="#B87816"/><stop offset="1" stop-color="#FBE58A"/></linearGradient></defs>
+<rect x="731" y="92" width="214" height="190" rx="17" fill="#1B2235" stroke="#3A435A"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5.2s" repeatCount="indefinite"/>
+<path d="M805 125 C778 118 783 158 810 157 M870 125 C897 118 892 158 865 157" fill="none" stroke="#FBE58A" stroke-width="5"/>
+<path d="M801 117 H875 L867 155 Q861 175 838 177 Q815 175 809 155 Z" fill="url(#metal3)" stroke="#FBE58A" stroke-width="2"/>
+<path d="M838 176 V190 M816 198 H860" stroke="#FBE58A" stroke-width="7" stroke-linecap="round"/>
+<path d="M815 202 L861 202 L869 213 L861 225 H815 L807 213 Z" fill="#30394b" stroke="#B87816"/>
+</g>
+<text x="838" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#F5F3ED">E-CELL MEMBER</text>
+<text x="838" y="263" text-anchor="middle" class="small">Technical committee · 2025–26</text>
+<defs><linearGradient id="metal4" x2="1" y2="1"><stop stop-color="#D9E0E8"/><stop offset=".5" stop-color="#68798D"/><stop offset="1" stop-color="#D9E0E8"/></linearGradient></defs>
+<rect x="963" y="92" width="214" height="190" rx="17" fill="#1B2235" stroke="#3A435A"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5.6s" repeatCount="indefinite"/>
+<path d="M1037 125 C1010 118 1015 158 1042 157 M1102 125 C1129 118 1124 158 1097 157" fill="none" stroke="#D9E0E8" stroke-width="5"/>
+<path d="M1033 117 H1107 L1099 155 Q1093 175 1070 177 Q1047 175 1041 155 Z" fill="url(#metal4)" stroke="#D9E0E8" stroke-width="2"/>
+<path d="M1070 176 V190 M1048 198 H1092" stroke="#D9E0E8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1047 202 L1093 202 L1101 213 L1093 225 H1047 L1039 213 Z" fill="#30394b" stroke="#68798D"/>
+</g>
+<text x="1070" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#F5F3ED">HACKATHONS</text>
+<text x="1070" y="263" text-anchor="middle" class="small">Three finalist selections · 2025–26</text>
+<text x="40" y="304" class="small">Hackathon finalist: Hack To Crack 2.0 · SYN3RGY 3.0 · HackCelestial 3.0</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+<title id="title">Competitive programming profiles</title>
+<desc id="desc">Configured handles only; no unverified statistics are shown.</desc>
+<defs>
+<linearGradient id="accent-gradient" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F3C34E"/><stop offset="1" stop-color="#F29B38"/></linearGradient>
+<radialGradient id="hero-glow"><stop stop-color="#F3C34E" stop-opacity=".2"/><stop offset="1" stop-color="#101322" stop-opacity="0"/></radialGradient>
+<clipPath id="avatar-clip"><circle cx="1035" cy="155" r="60"/></clipPath>
+<style>
+.label{font:600 11px Arial,sans-serif;fill:#A9B0C1;letter-spacing:1.35px}
+.small{font:12px Arial,sans-serif;fill:#A9B0C1}
+.body{font:13px Arial,sans-serif;fill:#A9B0C1}
+.value{font:700 29px Arial,sans-serif;fill:#F5F3ED}
+.title{font:700 21px Arial,sans-serif;fill:#F5F3ED}
+.float{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="1198" height="228" rx="22" fill="#101322" stroke="#3A435A"/>
+<text x="40" y="45" class="title">Competitive programming</text>
+<text x="40" y="69" class="small">Account handles must be supplied and verified before linking.</text>
+<rect x="32" y="91" width="276" height="103" rx="15" fill="#1B2235" stroke="#3A435A"/>
+<rect x="32" y="91" width="5" height="103" rx="2" fill="#F5B33F"/>
+<circle cx="71" cy="126" r="15" fill="#F5B33F" opacity=".25"/>
+<text x="97" y="131" font-family="Arial" font-size="16" font-weight="700" fill="#F5F3ED">LeetCode</text>
+<text x="57" y="167" class="small">Handle not configured</text>
+<rect x="324" y="91" width="276" height="103" rx="15" fill="#1B2235" stroke="#3A435A"/>
+<rect x="324" y="91" width="5" height="103" rx="2" fill="#E6B38E"/>
+<circle cx="363" cy="126" r="15" fill="#E6B38E" opacity=".25"/>
+<text x="389" y="131" font-family="Arial" font-size="16" font-weight="700" fill="#F5F3ED">CodeChef</text>
+<text x="349" y="167" class="small">Handle not configured</text>
+<rect x="616" y="91" width="276" height="103" rx="15" fill="#1B2235" stroke="#3A435A"/>
+<rect x="616" y="91" width="5" height="103" rx="2" fill="#8BCD86"/>
+<circle cx="655" cy="126" r="15" fill="#8BCD86" opacity=".25"/>
+<text x="681" y="131" font-family="Arial" font-size="16" font-weight="700" fill="#F5F3ED">GeeksforGeeks</text>
+<text x="641" y="167" class="small">Handle not configured</text>
+<rect x="908" y="91" width="276" height="103" rx="15" fill="#1B2235" stroke="#3A435A"/>
+<rect x="908" y="91" width="5" height="103" rx="2" fill="#84DBB3"/>
+<circle cx="947" cy="126" r="15" fill="#84DBB3" opacity=".25"/>
+<text x="973" y="131" font-family="Arial" font-size="16" font-weight="700" fill="#F5F3ED">HackerRank</text>
+<text x="933" y="167" class="small">Handle not configured</text>
+<text x="40" y="216" class="small">No problem counts, ratings or rankings are inferred.</text>
+</svg>

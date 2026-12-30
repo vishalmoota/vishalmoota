@@ -1,0 +1,85 @@
+{
+  "username": "vishalmoota",
+  "display_name": "Vishal Moota",
+  "headline": "Full-Stack Developer",
+  "subtitle": "Building practical software with clean interfaces and reliable backends",
+  "rotating_titles": [
+    "Computer Engineering student",
+    "Building web applications end to end",
+    "Exploring backend systems and computer vision"
+  ],
+  "email": "vishalmoota2005@gmail.com",
+  "degree": "B.E. Computer Engineering",
+  "college": "Watumull Institute of Engineering and Technology",
+  "academic_period": "2023–2027",
+  "cgpa": "9.33",
+  "accent": "#F3C34E",
+  "background": "#101322",
+  "panel": "#252D42",
+  "muted": "#A9B0C1",
+  "text": "#F5F3ED",
+  "linkedin_url": "https://www.linkedin.com/in/vishal-moota/",
+  "projects": [
+    {
+      "name": "VitalSense",
+      "tagline": "Contactless Vital Signs Monitor",
+      "description": "Webcam-based rPPG monitoring with a real-time dashboard, facial tracking, physiological metrics and per-user history.",
+      "stack": [
+        "React",
+        "Vite",
+        "FastAPI",
+        "WebSockets",
+        "MongoDB"
+      ],
+      "repo_url": "https://github.com/vishalmoota/vitalsense-ai-monitor"
+    },
+    {
+      "name": "CodeQuest",
+      "tagline": "Gamified Coding Learning Platform",
+      "description": "Guided courses, in-browser coding challenges, project tutorials, community features and XP-based progression.",
+      "stack": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Socket.IO"
+      ],
+      "repo_url": "https://github.com/vishalmoota/codequest",
+      "live_url": "https://codequest-one-lovat.vercel.app"
+    },
+    {
+      "name": "E-Placement Portal",
+      "tagline": "College Recruitment Management System",
+      "description": "Role-based placement portal with job listings, application tracking, resume uploads and faculty workflows.",
+      "stack": [
+        "Firebase",
+        "JavaScript",
+        "Firestore",
+        "Cloud Functions"
+      ],
+      "repo_url": "https://github.com/vishalmoota/e-placement-portal"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "CSI Technical Co-Head",
+      "detail": "Organized technical events and supported delivery of the 24-hour Hackverse 2.0 hackathon.",
+      "year": "2025–26"
+    },
+    {
+      "title": "NEC — IIT Bombay Finalist",
+      "detail": "Selected as a finalist through the E-Cell committee.",
+      "year": "2025"
+    },
+    {
+      "title": "Hackathon Finalist",
+      "detail": "Hack To Crack 2.0 · SYN3RGY 3.0 · HackCelestial 3.0",
+      "year": "2025–26"
+    }
+  ],
+  "competitive_programming": {
+    "leetcode": "",
+    "codechef": "",
+    "geeksforgeeks": "",
+    "hackerrank": ""
+  }
+}
